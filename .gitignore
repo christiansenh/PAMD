@@ -1,0 +1,5 @@
+*.dat
+*.pdb
+*.out
+potEnergy*
+*.log
